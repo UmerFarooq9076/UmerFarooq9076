@@ -67,26 +67,6 @@
 
 ---
 
-## 📊 GitHub Stats (Animated)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UmerFarooq9076&show_icons=true&theme=tokyonight&count_private=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=UmerFarooq9076&theme=tokyonight" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=UmerFarooq9076&theme=tokyonight&row=1&no-frame=true" />
-</p>
-
----
-
 ## 🤝 Let’s Work Together
 
 - 💼 Open to **freelance, remote & long-term projects**
