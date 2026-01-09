@@ -3,24 +3,26 @@
 </h1>
 
 <h3 align="center">
-  🚀 Full-Stack JavaScript Developer | MEAN Stack | React | Automation | AI
+  🚀 Senior Full-Stack Developer | MEAN & MERN | AI Automation & Chatbots
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;MEAN+Stack+Expert;React+%26+Next.js+Developer;Node.js+%26+Automation+Specialist;AI+Tools+Power+User&center=true&width=650&height=45&color=00F7FF&vCenter=true&size=22" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=5%2B+Years+MEAN+%26+MERN+Experience;Angular%2C+React%2C+Next.js+Expert;Node.js+Backend+Developer;AI+Automation+%26+Chatbots+Developer;Rasa+%26+LangChain+Specialist&center=true&width=750&height=45&color=00F7FF&vCenter=true&size=22" />
 </p>
 
 ---
 
-## 🙋‍♂️ About Me
+## 👨‍💻 About Me
 
-- 💻 MEAN Stack Developer (MongoDB, Express, Angular, Node.js)
-- ⚛️ React, Next.js & Angular expert
-- 📱 Ionic Angular & React Native experience
-- 🔗 Backend APIs & WebSocket integrations
-- 🤖 Automation using **n8n** & **Make.com**
-- 🧠 AI Tools: ChatGPT, Gemini, Grok, Blackbox
-- 🎯 Clean code | Scalable systems | Real-world solutions
+- 💼 **5+ years** of professional experience in **MEAN & MERN Stack**
+- 🤖 **1+ year** experience in **AI Automation & AI Chatbots**
+- ⚛️ Frontend expert in **Angular, React & Next.js**
+- 🔙 Backend development with **Node.js & Express**
+- 🧠 AI Chatbots using **Rasa** & **LangChain**
+- 🔗 Workflow automation with **n8n** & **Make.com**
+- 🗄️ Databases: **MongoDB, PostgreSQL, Firebase, Supabase**
+- 🧪 AI tools power-user: **ChatGPT, Gemini, Grok, Blackbox**
+- 🎯 Focused on performance, scalability & clean architecture
 
 ---
 
@@ -41,20 +43,34 @@
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase)
 
----
-
-## ⚙️ Automation & AI
-
+### 🤖 AI, Automation & Chatbots
+![Rasa](https://img.shields.io/badge/Rasa-5A17EE?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-0A0A0A?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-FF6A00?style=for-the-badge)
 ![Make](https://img.shields.io/badge/Make.com-6E00FF?style=for-the-badge)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge)
+![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge)
+![Blackbox](https://img.shields.io/badge/Blackbox-111111?style=for-the-badge)
+
+---
+
+## 🚀 What I Build
+
+- Enterprise-grade MEAN & MERN applications
+- Scalable REST & WebSocket APIs
+- AI-powered chatbots (Rasa + LLMs)
+- LangChain-based AI workflows
+- Automation pipelines using n8n & Make
+- Admin dashboards & SaaS platforms
+- AI-assisted internal tools
 
 ---
 
 ## 📊 GitHub Stats (Animated)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UmerFarooq9076&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=UmerFarooq9076&show_icons=true&theme=tokyonight&count_private=true" />
 </p>
 
 <p align="center">
@@ -63,18 +79,24 @@
 
 ---
 
-## 🤝 Let’s Connect
+## 🏆 GitHub Trophies
 
 <p align="center">
-  ⭐ If you like my work, give a star to my repositories  
-</p>
-
-<p align="center">
-  💼 Open for freelance & remote opportunities  
+  <img src="https://github-profile-trophy.vercel.app/?username=UmerFarooq9076&theme=tokyonight&row=1&no-frame=true" />
 </p>
 
 ---
 
+## 🤝 Let’s Work Together
+
+- 💼 Open to **freelance, remote & long-term projects**
+- 🤖 AI automation & chatbot consulting
+- 🚀 Full-stack product development
+
 <p align="center">
-  🚀 *Code is not just about solving problems, it’s about creating value.*
+  ⭐ If you like my work, give a star to my repositories!
+</p>
+
+<p align="center">
+  🚀 <i>Code + AI + Automation = Scalable Solutions</i>
 </p>
