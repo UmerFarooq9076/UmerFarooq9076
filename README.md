@@ -73,9 +73,6 @@
 - 🤖 AI automation & chatbot consulting
 - 🚀 Full-stack product development
 
-<p align="center">
-  ⭐ If you like my work, give a star to my repositories!
-</p>
 
 <p align="center">
   🚀 <i>Code + AI + Automation = Scalable Solutions</i>
