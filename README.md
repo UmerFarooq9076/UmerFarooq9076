@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-  🚀 Senior Full-Stack Developer | MEAN & MERN | AI Automation & Chatbots
+  🚀 Senior Full-Stack Developer | MEAN & MERN | .Net Core | AI Automation & Chatbots
 </h3>
 
 <p align="center">
@@ -15,13 +15,13 @@
 ## 👨‍💻 About Me
 
 - 💼 **5+ years** of professional experience in **MEAN & MERN Stack**
-- 🤖 **1+ year** experience in **AI Automation & AI Chatbots**
+- 🤖 **1+ year** experience in **.Net Core Entity Framework**
 - ⚛️ Frontend expert in **Angular, React & Next.js**
-- 🔙 Backend development with **Node.js & Express**
+- 🔙 Backend development with **Node.js & .Net Core Entity Framework**
 - 🧠 AI Chatbots using **Rasa** & **LangChain**
 - 🔗 Workflow automation with **n8n** & **Make.com**
-- 🗄️ Databases: **MongoDB, PostgreSQL, Firebase, Supabase**
-- 🧪 AI tools power-user: **ChatGPT, Gemini, Grok, Blackbox**
+- 🗄️ Databases: **MongoDB, PostgreSQL, Firebase, Supabase, MySQL**
+- 🧪 AI tools power-user: **Claude, ChatGPT, Gemini, Grok, Blackbox**
 - 🎯 Focused on performance, scalability & clean architecture
 
 ---
