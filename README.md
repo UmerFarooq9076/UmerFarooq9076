@@ -3,13 +3,12 @@
 </h1>
 
 <h3 align="center">
-  🚀 Senior Full-Stack Developer | MEAN & MERN | .Net Core | AI Automation & Chatbots
+  🚀 Senior Full-Stack Developer
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=5%2B+Years+MEAN+%26+MERN+Experience;Angular%2C+React%2C+Next.js+Expert;Node.js+Backend+Developer;AI+Automation+%26+Chatbots+Developer;Rasa+%26+LangChain+Specialist&center=true&width=750&height=45&color=00F7FF&vCenter=true&size=22" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=5%2B+Years+MEAN+%26+MERN+Experience;Angular%2C+React%2C+Next.js+Expert;Node.js+%26+.NET+Core+Backend+Developer;AI+Automation+%26+Chatbots+Developer;Rasa+%26+LangChain+Specialist&center=true&width=750&height=45&color=00F7FF&vCenter=true&size=22" />
 </p>
-
 ---
 
 ## 👨‍💻 About Me
@@ -36,13 +35,14 @@
 ### 🔙 Backend
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![.NET Core](https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
 
 ### 🗄️ Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase)
-
 ### 🤖 AI, Automation & Chatbots
 ![Rasa](https://img.shields.io/badge/Rasa-5A17EE?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-0A0A0A?style=for-the-badge)
